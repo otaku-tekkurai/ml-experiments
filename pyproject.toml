@@ -1,0 +1,23 @@
+[project]
+name = "ml-experiments"
+version = "0.1.0"
+description = "ML experiments monorepo"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mlflow>=2.0",
+    "jupyter>=1.0",
+    "ipykernel>=6.0",
+    "ruff>=0.1",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0",
+]
+
+[tool.uv.workspace]
+members = ["packages/*", "experiments/*"]
+
+[tool.uv.sources]
+common = { workspace = true }

@@ -1,0 +1,17 @@
+[project]
+name = "exp-001-example"
+version = "0.1.0"
+description = "Example experiment template"
+requires-python = ">=3.12"
+dependencies = [
+    "common",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv.sources]
+common = { workspace = true }
