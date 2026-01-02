@@ -11,8 +11,8 @@ dependencies = [
     "ruff>=0.1",
 ]
 
-[tool.uv]
-dev-dependencies = [
+[dependency-groups]
+dev = [
     "pytest>=8.0",
 ]
 
